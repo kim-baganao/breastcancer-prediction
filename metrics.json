@@ -1,0 +1,35 @@
+{
+  "model_a": {
+    "Accuracy": 0.9771528998242531,
+    "Log Loss": 0.07396652724830442,
+    "ROC AUC": 0.9946884414143016,
+    "Confusion Matrix": [
+      [
+        352,
+        5
+      ],
+      [
+        8,
+        204
+      ]
+    ],
+    "Classification Report": "              precision    recall  f1-score   support\n\n           0       0.98      0.99      0.98       357\n           1       0.98      0.96      0.97       212\n\n    accuracy                           0.98       569\n   macro avg       0.98      0.97      0.98       569\nweighted avg       0.98      0.98      0.98       569\n"
+  },
+  "model_b": {
+    "Accuracy": 0.9789103690685413,
+    "Log Loss": 0.07514087048419915,
+    "ROC AUC": 0.9947545055758152,
+    "Confusion Matrix": [
+      [
+        352,
+        5
+      ],
+      [
+        7,
+        205
+      ]
+    ],
+    "Classification Report": "              precision    recall  f1-score   support\n\n           0       0.98      0.99      0.98       357\n           1       0.98      0.97      0.97       212\n\n    accuracy                           0.98       569\n   macro avg       0.98      0.98      0.98       569\nweighted avg       0.98      0.98      0.98       569\n"
+  },
+  "selected_model": "B"
+}

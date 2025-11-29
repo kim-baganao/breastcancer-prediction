@@ -1,0 +1,81 @@
+.app {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  padding: 24px;
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 32px;
+  color: #0b486b;
+  margin-bottom: 8px;
+}
+
+.original-section, .forecast-section {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(11,72,107,0.08);
+  padding: 20px;
+  margin-bottom: 22px;
+}
+
+.chart-container {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.info {
+  color: #374151;
+  margin-top: 12px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn {
+  background: linear-gradient(90deg,#0b486b 0%,#1e6b9f 100%);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 30px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Streamlit-specific tweaks */
+.stButton>button {
+  background: linear-gradient(90deg,#0b486b 0%,#1e6b9f 100%);
+  color: white;
+  border-radius: 8px !important;
+}
+.stDownloadButton>button {
+  background: #0b486b;
+  color: #fff;
+  border-radius: 8px !important;
+}
+.section-title h2, .section-title h3 {
+  color: #0b486b;
+}
+.stSidebar {
+  background: linear-gradient(180deg,#f1f5f9 0%, #ffffff 100%);
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.04);
+  margin-bottom: 16px;
+}
+.muted {
+  color: #6b7280;
+}
